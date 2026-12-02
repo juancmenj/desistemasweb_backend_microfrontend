@@ -1,0 +1,51 @@
+{
+    "webpacksContent": {
+        "backgroundImage": "webpacks\/bnr-webpacks.jpg",
+        "titulo": "We thinks in your future",
+        "subTitulo": "You have a new idea in mind, come with us, we will help you, we are experts in creating websites for you, just the way you want it. Learn about our financing plans; Very accessible Web packages, in addition to great super offers for you.",
+        "titulo_promocion": "current promotion,current promotions",
+        "titulo_paquetes_web": "Promociones para PAQUETE",
+        "incluyeText": "Includes"
+    },
+    "beneficios": [
+        "Responsive design",
+        "Cover Banners",
+        "Carousel slider",
+        "Homepage",
+        "General pages",
+        "Contact page",
+        "System of comments",
+        "Photo gallery",
+        "Social media"
+    ],
+    "paquetes": [
+        {
+            "id_pqt": 1,
+            "regular_text": "Regular price",
+            "numBeneficio": 5,
+            "text_btn": "&iexcl;Request it here!",
+            "url_btn": "\/contacto\/1"
+        },
+        {
+            "id_pqt": 2,
+            "regular_text": "Regular price",
+            "numBeneficio": 5,
+            "text_btn": "&iexcl;Request it here!",
+            "url_btn": "/contacto?p=2"
+        },
+        {
+            "id_pqt": 3,
+            "regular_text": "Regular price",
+            "numBeneficio": 8,
+            "text_btn": "&iexcl;Request it here!",
+            "url_btn": "\/contacto\/3"
+        },
+        {
+            "id_pqt": 4,
+            "regular_text": "Regular price",
+            "numBeneficio": 9,
+            "text_btn": "&iexcl;Request it here!",
+            "url_btn": "\/contacto\/4"
+        }
+    ]
+}

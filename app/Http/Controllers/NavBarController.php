@@ -2,12 +2,12 @@
 
 namespace App\Http\Controllers;
 
-use App\Services\NavBarContentService;
+use App\Services\GeneralsService;
 use Illuminate\Http\JsonResponse;
 
 class NavBarController extends Controller
 {
-    public function __construct(private NavBarContentService $navBar) {}
+    public function __construct(private GeneralsService $navBar) {}
 
     public function show(string $lang): JsonResponse
     {
@@ -15,7 +15,7 @@ class NavBarController extends Controller
 
         return response()->json([
             'locale' => $locale,
-            'container'   => $this->navBar->get($locale),
+            'container'   => $this->navBar->get($locale, "navBar"),
         ]);
     }
 }

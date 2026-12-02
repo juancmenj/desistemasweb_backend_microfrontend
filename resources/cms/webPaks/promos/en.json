@@ -1,0 +1,19 @@
+[
+    {
+        "id_promo": "NAVIDAD2026",
+        "id_pqt": 3,
+        "img_promo": "webpacks/promos/NAVIDAD2023.jpg",
+        "titulo_promo": "Offert father day",
+        "info_promo": "Compra un PAQUETE <NOMBRE_PQT>, y recibe el <strong><PORCENTAGE>% de descuento</strong> usando el siguente código",
+        "info_extra_promo": "Ademas obtienes alojamiento web y dominio <strong>gratis por un año</strong>.",
+        "fecha_promo": "Promoción válida del <FECHA_INICIO_PROMO> al <FECHA_FIN_PROMO>",
+        "oferta_text": "<PORCENTAGE>% de descuento",
+        "text_btn_promo": "Solicíta tu Paquete ya!",
+        "url_btn_promo": "/contacto/1",
+        "titulo_terms": "Ver términos y condiciones",
+        "terms": [
+            "termino1",
+            "termino2"
+        ]
+    }
+]

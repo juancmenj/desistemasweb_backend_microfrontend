@@ -8,36 +8,65 @@
         {
             "link": "",
             "label": "About us",
-            "subMenu": [
+            "subMenus": [
                 {
-                    "icon": "fas fa-building",
-                    "label": "Our company",
-                    "items": [
+                    "showSubMenu": true,
+                    "subMenu": [
                         {
-                            "link": "\/nosotros",
-                            "labels": "About us"
+                            "icon": "fas fa-building",
+                            "label": "Our company",
+                            "showItems": true,
+                            "items": [
+                                {
+                                    "link": "\/nosotros",
+                                    "labels": "About us",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/oferta",
+                                    "labels": "Our services",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/staff",
+                                    "labels": "Staff",
+                                    "show": true
+                                }
+                            ]
                         },
                         {
-                            "link": "\/oferta",
-                            "labels": "Our services"
-                        },
-                        {
-                            "link": "\/staff",
-                            "labels": "Staff"
+                            "icon": "fas fa-plus",
+                            "label": "More proyect",
+                            "showItems": true,
+                            "items": [
+                                {
+                                    "link": "\/shopping",
+                                    "labels": "Shopping in Amazon",
+                                    "show": true
+                                }
+                            ]
                         }
                     ]
                 },
-                {
-                    "icon": "fas fa-plus-square",
-                    "label": "The web",
-                    "items": [
+                 {
+                    "showSubMenu": true,
+                    "subMenu": [
                         {
-                            "link": "\/webdesign",
-                            "labels": "Web design and development"
-                        },
-                        {
-                            "link": "\/responsive",
-                            "labels": "Responsive design"
+                            "icon": "fas fa-plus-square",
+                            "label": "La web",
+                            "showAll": true,
+                            "items": [
+                                {
+                                    "link": "\/webdesign",
+                                    "labels": "Web design and development",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/responsive",
+                                    "labels": "Responsive design",
+                                    "show": true
+                                }
+                            ]
                         }
                     ]
                 }

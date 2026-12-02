@@ -2,12 +2,14 @@
 
 namespace App\Http\Controllers;
 
-use App\Services\HomeContentService;
+use App\Services\GeneralsService;
 use Illuminate\Http\JsonResponse;
 
 class HomeController extends Controller
 {
-    public function __construct(private HomeContentService $home) {}
+    public function __construct(private GeneralsService $home)
+    {
+    }
 
     public function show(string $lang): JsonResponse
     {
@@ -15,7 +17,7 @@ class HomeController extends Controller
 
         return response()->json([
             'locale' => $locale,
-            'container'   => $this->home->get($locale),
+            'container' => $this->home->get($locale, "home"),
         ]);
     }
 }

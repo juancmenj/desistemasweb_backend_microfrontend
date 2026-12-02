@@ -1,0 +1,36 @@
+[
+    {
+        "id_promo": "NAVIDAD2026",
+        "id_pqt": 3,
+        "img_promo": "webpacks/promos/NAVIDAD2023.jpg",
+        "titulo_promo": "Offert father day",
+        "info_promo": "Compra un PAQUETE <NOMBRE_PQT>, y recibe el <strong><PORCENTAGE>% de descuento</strong> usando el siguiente código",
+        "info_extra_promo": "Ademas obtienes alojamiento web y dominio <strong>gratis por un año</strong>.",
+        "fecha_promo": "Promoción válida del <FECHA_INICIO_PROMO> al <FECHA_FIN_PROMO>",
+        "oferta_text": "<PORCENTAGE>% de descuento",
+        "text_btn_promo": "Solicíta tu Paquete ya!",
+        "url_btn_promo": "/contacto/1",
+        "titulo_terms": "Ver términos y condiciones",
+        "terms": [
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        ]
+    },
+    {
+        "id_promo": "DICIEMBRE2026",
+        "id_pqt": 3,
+        "img_promo": "webpacks/promos/NAVIDAD2023.jpg",
+        "titulo_promo": "Offert father day",
+        "info_promo": "Compra un PAQUETE <NOMBRE_PQT>, y recibe el <strong><PORCENTAGE>% de descuento</strong> usando el siguiente código",
+        "info_extra_promo": "Ademas obtienes alojamiento web y dominio <strong>gratis por un año</strong>.",
+        "fecha_promo": "Promoción válida del <FECHA_INICIO_PROMO> al <FECHA_FIN_PROMO>",
+        "oferta_text": "<PORCENTAGE>% de descuento",
+        "text_btn_promo": "Solicíta tu Paquete ya!",
+        "url_btn_promo": "/contacto/1",
+        "titulo_terms": "Ver términos y condiciones",
+        "terms": [
+            "termino1",
+            "termino2"
+        ]
+    }
+]

@@ -1,0 +1,51 @@
+{
+    "webpacksContent": {
+        "backgroundImage": "webpacks\/bnr-webpacks.jpg",
+        "titulo": "Pensamos mucho en tu futuro",
+        "subTitulo": "Tienes una idea nueva en mente, ven con nosotros, te ayudaremos, somos expertos en crear sitios web a tu medida, tal como lo quieres. Conoce nuestros planes de financiamiento; Paquetes Web muy accesibles, ademas de grandes super ofertas para ti.",
+        "titulo_promocion": "promoción vigente,promociones vigentes",
+        "titulo_paquetes_web": "Promociones para PAQUETE",
+        "incluyeText": "Incluye"
+    },
+    "beneficios": [
+        "Diseño adaptable",
+        "Banner de Portada",
+        "Slider tipo carrusel",
+        "Página Principal",
+        "Páginas Generales",
+        "Página de Contacto",
+        "Sistema de Comentarios",
+        "Galeria Fotográfica",
+        "Redes Sociales"
+    ],
+    "paquetes": [
+        {
+            "id_pqt": 1,
+            "regular_text": "Precio regular",
+            "numBeneficio": 5,
+            "text_btn": "&iexcl;Solicítalo aquí!",
+            "url_btn": "/contacto?p=1"
+        },
+        {
+            "id_pqt": 2,
+            "regular_text": "Precio regular",
+            "numBeneficio": 5,
+            "text_btn": "&iexcl;Solicítalo aquí!",
+            "url_btn": "/contacto?p=2"
+        },
+        {
+            "id_pqt": 3,
+            "regular_text": "Precio regular",
+            "numBeneficio": 8,
+            "text_btn": "&iexcl;Solicítalo aquí!",
+            "url_btn": "/contacto?p=3"
+        },
+        {
+            "id_pqt": 4,
+            "regular_text": "Precio regular",
+            "numBeneficio": 9,
+            "text_btn": "&iexcl;Solicítalo aquí!",
+            "url_btn": "/contacto?p=4"
+        }
+    ]
+}

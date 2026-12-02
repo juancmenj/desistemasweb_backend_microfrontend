@@ -2,12 +2,12 @@
 
 namespace App\Http\Controllers;
 
-use App\Services\FooterContentService;
+use App\Services\GeneralsService;
 use Illuminate\Http\JsonResponse;
 
 class FooterController extends Controller
 {
-    public function __construct(private FooterContentService $footer) {}
+    public function __construct(private GeneralsService $footer) {}
 
     public function show(string $lang): JsonResponse
     {
@@ -15,7 +15,7 @@ class FooterController extends Controller
 
         return response()->json([
             'locale' => $locale,
-            'container'   => $this->footer->get($locale),
+            'container'   => $this->footer->get($locale, "footer"),
         ]);
     }
 }

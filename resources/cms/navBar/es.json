@@ -8,36 +8,65 @@
         {
             "link": "",
             "label": "¿Quienes Somos?",
-            "subMenu": [
+            "subMenus": [
                 {
-                    "icon": "fas fa-building",
-                    "label": "Nuestra empresa",
-                    "items": [
+                    "showSubMenu": true,
+                    "subMenu": [
                         {
-                            "link": "\/nosotros",
-                            "labels": "¿Quienes Somos?"
+                            "icon": "fas fa-building",
+                            "label": "Nuestra empresa",
+                            "showItems": true,
+                            "items": [
+                                {
+                                    "link": "\/nosotros",
+                                    "labels": "¿Quienes Somos?",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/oferta",
+                                    "labels": "Nuestros servicios",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/staff",
+                                    "labels": "Personal calificado",
+                                    "show": true
+                                }
+                            ]
                         },
                         {
-                            "link": "\/oferta",
-                            "labels": "Nuestros servicios"
-                        },
-                        {
-                            "link": "\/staff",
-                            "labels": "Personal calificado"
+                            "icon": "fas fa-plus",
+                            "label": "Más proyectos",
+                            "showItems": true,
+                            "items": [
+                                {
+                                    "link": "\/shopping",
+                                    "labels": "Comprar en Amazon",
+                                    "show": true
+                                }
+                            ]
                         }
                     ]
                 },
                 {
-                    "icon": "fas fa-plus-square",
-                    "label": "La web",
-                    "items": [
+                    "showSubMenu": true,
+                    "subMenu": [
                         {
-                            "link": "\/webdesign",
-                            "labels": "Diseño y desarrollo web"
-                        },
-                        {
-                            "link": "\/responsive",
-                            "labels": "Responsive design"
+                            "icon": "fas fa-plus-square",
+                            "label": "La web",
+                            "showAll": true,
+                            "items": [
+                                {
+                                    "link": "\/webdesign",
+                                    "labels": "Diseño y desarrollo web",
+                                    "show": true
+                                },
+                                {
+                                    "link": "\/responsive",
+                                    "labels": "Responsive design",
+                                    "show": true
+                                }
+                            ]
                         }
                     ]
                 }
