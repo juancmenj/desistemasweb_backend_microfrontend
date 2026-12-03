@@ -1,0 +1,49 @@
+{
+    "contactoContent": {
+        "backgroundImage": "contacto\/bnr-contacto.jpg",
+        "titulo": "Contact us",
+        "subTitulo": "The satisfaction of our clients and the pleasure of serving their business or company to improve their productivity through internet advertising is what identifies us and motivates us to serve you better every day. It will be a pleasure to assist you.",
+        "tituloMensajeOkPacks": "Congratulations",
+        "mensajeOkPacks": "You are interested in the <strong><PKT><\/strong> package, fill out the following form and wait for a sales executive to contact you. We're here to serve you.",
+        "tituloMensajeErrorPacks": "Oh! It seems there was an error",
+        "mensajeErrorPacks": "You have selected a package that is not available ...",
+        "packsName": [
+            "BÁSICO — Clásico",
+            "BÁSICO — Adaptable",
+            "PREMIUM — Clásico",
+            "PREMIUM — Adaptable"
+        ]
+    },
+    "leftSection": {
+        "imgSection": "contacto\/operator.png",
+        "telefonos": "Call us on the phones:<\/br> +(503) 7954 5403<\/br>+(503) 2239 1884.",
+        "correos": "Send a mail to us at:<\/br>desistemasweb@gmail.com<\/br>juancmenj@gmail.com"
+    },
+    "formContacto": {
+        "titulo": "Contact us",
+        "info": "Fill out the following form and tell us your doubts or concerns, an executive from <div class='logo'><span class='p1'>desistemas<\/span><span class='p2'>WEB<\/span><span class='p3'>\/\/<\/span><\/div> will contact you as soon as possible.",
+        "ok_icon": "fas fa-check",
+        "error_icon": "fas fa-times",
+        "save_button": "Send now",
+        "cancel_button": "Cancel",
+        "reset_button": "Clear",
+        "inputName": {
+            "placeholder": "Your name",
+            "required_text": "Field <u>Name<\/u> is required."
+        },
+        "inputEmail": {
+            "placeholder": "Your email",
+            "wrong_text": "Email is wrong",
+            "required_text": "Field <u>Email<\/u> is required."
+        },
+        "inputTel": {
+            "placeholder": "Telephone: +(503) 55555-5555",
+            "wrong_text": "The phone number is wrong: +(503) 55555-5555",
+            "required_text": "Field <u>Telephone<\/u> is required."
+        },
+        "inputMensaje": {
+            "placeholder": "Write us your concerns...",
+            "required_text": "This field can not be empty."
+        }
+    }
+}

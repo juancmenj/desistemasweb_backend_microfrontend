@@ -1,0 +1,49 @@
+{
+    "contactoContent": {
+        "backgroundImage": "contacto/bnr-contacto.jpg",
+        "titulo": "Contáctenos",
+        "subTitulo": "La satisfacción de nuestros cliente y el agrado de servir en su negocio o empresa a mejorar su productividad mediante publicidad en internet es lo que nos identifica y nos motiva a servirte mejor cada día. Será un placer atenderte.",
+        "tituloMensajeOkPacks": "En hora buena",
+        "mensajeOkPacks": "Estas interesado en el paquete <strong><PKT><\/strong> llena el siguiente formulario y espera a que un ejecutivo de ventas se ponga en contacto contigo. Estamos para servirte.",
+        "tituloMensajeErrorPacks": "&iexcl;Oh! parece que há habido un error",
+        "mensajeErrorPacks": "Has seleccionado un paquete que no está disponible...",
+        "packsName": [
+            "BÁSICO — Clásico",
+            "BÁSICO — Adaptable",
+            "PREMIUM — Clásico",
+            "PREMIUM — Adaptable"
+        ]
+    },
+    "leftSection": {
+        "imgSection": "contacto/operator.png",
+        "telefonos": "Llámanos a los teléfonos:<\/br> +(503) 7954 5403<\/br>+(503) 2239 1884.",
+        "correos": "Escríbenos a los correos electrónicos:<\/br>desistemasweb@gmail.com<\/br>juancmenj@gmail.com"
+    },
+    "formContacto": {
+        "titulo": "Comunicate con nosotros",
+        "info": "Llena el siguiente formulario y coméntanos tus dudas o inquietudes, un ejecutivo de <div class='logo'><span class='p1'>desistemas<\/span><span class='p2'>WEB<\/span><span class='p3'>\/\/<\/span><\/div> se pondrá en contacto contigo a la brevedad posible.",
+        "ok_icon": "fas fa-check",
+        "error_icon": "fas fa-times",
+        "save_button": "Enviar ahora",
+        "cancel_button": "Cancelar",
+        "reset_button": "Limpiar",
+        "inputName": {
+            "placeholder": "Tu nombre",
+            "required_text": "Campo <u>Nombre<\/u> es requerido."
+        },
+        "inputEmail": {
+            "placeholder": "Correo electrónico",
+            "wrong_text": "El Correo electrónico es incorrecto",
+            "required_text": "Campo <u>Correo electrónico<\/u> es requerido."
+        },
+        "inputTel": {
+            "placeholder": "Teléfono: +(503) 55555-5555",
+            "wrong_text": "El número de Teléfono es incorrecto: +(503) 55555-5555",
+            "required_text": "Campo <u>Teléfono<\/u> es requerido."
+        },
+        "inputMensaje": {
+            "placeholder": "Escríbenos tus inquietudes...",
+            "required_text": "Este campo no puede estar vacío."
+        }
+    }
+}
