@@ -1,0 +1,29 @@
+{
+    "nosotrosContent": {
+        "backgroundImage": "nosotros/bnr-nosotros.jpg",
+        "titulo": "¿Quienes Somos?",
+        "subTitulo": "Somos una empresa dedicada al Diseño y Desarrollo de Sistemas Web, utilizando las últimas tecnologías en maquetación de la actualidad. Nuestro equipo es un grupo de profesionales creativos y apasionados por el diseño."
+    },
+    "nosotrosElements": [
+        {
+            "tituloElements": "desistemasWEB//",
+            "imgElements": "commons/logo.png",
+            "textElements": "Somos una empresa seria, dedicada al diseño y desarrollo de modernos sistemas web. Nuestros proyectos son elaborados con las últimas tecnologías web y responsive design."
+        },
+        {
+            "tituloElements": "Somos expertos",
+            "imgElements": "nosotros/team.png",
+            "textElements": "Contamos con personal altamente calificado y de sólidos conocimientos en HTML5, diseño, programación web y bases de datos. Nuestros proyectos son elaborados con las últimas tecnologías web (Angular, React y Vue) y responsive design."
+        },
+        {
+            "tituloElements": "Misión",
+            "imgElements": "nosotros/mision.png",
+            "textElements": "Diseñar y crear elementos web y multimedia, de todo tipo, a nuestros clientes usando las últimas tecnologías en diseño y desarrollo web."
+        },
+        {
+            "tituloElements": "Visión",
+            "imgElements": "nosotros/vision.png",
+            "textElements": "Mantenernos en el mercado, aplicando nuestra creatividad y pasión en el diseño web, para brindar nuestro producto de calidad y aprobado por ellos."
+        }
+    ]
+}

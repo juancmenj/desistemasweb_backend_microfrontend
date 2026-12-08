@@ -1,0 +1,108 @@
+{
+    "elementos": [
+        {
+            "type": "web",
+            "backgroundImage": "portafolio\/bnr-webs.jpg",
+            "imgTabs": "fas fa-desktop",
+            "titulo": "Web pages",
+            "tituloPage": "The Web is our thing",
+            "subTitulo": "We build the website of your dreams. The satisfaction of our clients and the pleasure of serving them in their business or company to improve their productivity through internet advertising is what identifies us and motivates us to serve you better every day.",
+            "item": [
+                {
+                    "tituloElements": "Rosita's Restaurant",
+                    "imgElements": "portafolio\/webpages\/Rosita_Restaurant.png",
+                    "dateElements": "September 2023",
+                    "urlElements": "https:\/\/www.rositasrestaurant-nj.com"
+                },
+                {
+                    "tituloElements": "DATAList",
+                    "imgElements": "portafolio\/webpages\/DATAList.png",
+                    "dateElements": "May 2023",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "Grupo AM Ingenieros",
+                    "imgElements": "portafolio\/webpages\/Grupo_A&M_Ingenieros.png",
+                    "dateElements": "March 2022",
+                    "urlElements": "https:\/\/www.grupoamingenieros.com"
+                },
+                {
+                    "tituloElements": "Publiclicky",
+                    "imgElements": "portafolio\/webpages\/publiclicky.jpg",
+                    "dateElements": "July 2016",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "El Catálogo del Turista",
+                    "imgElements": "portafolio\/webpages\/elcatalogodelturista.jpg",
+                    "dateElements": "March 2015",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "BioSistemas",
+                    "imgElements": "portafolio\/webpages\/biosistemas.jpg",
+                    "dateElements": "May 2013",
+                    "urlElements": "http:\/\/www.biosistemas.net\/esp\/invent_biol.php"
+                },
+                {
+                    "tituloElements": "Centro Juvenil Asunción",
+                    "imgElements": "portafolio\/webpages\/asuncion.jpg",
+                    "dateElements": "August 2012",
+                    "urlElements": "http:\/\/asuncionchalatenango.16mb.com\/"
+                }
+            ]
+        },
+        {
+            "type": "logo",
+            "backgroundImage": "portafolio\/bnr-logos.jpg",
+            "imgTabs": "fas fa-monument",
+            "titulo": "Logos",
+            "tituloPage": "We are experts in creating brands",
+            "subTitulo": "We create your brand from <strong>only $49.99<\/strong>, remember the satisfaction of our clients and the pleasure of serving them in their business or company to improve their productivity through internet advertising is what identifies us and motivates us to serve you better every day.",
+            "item": [
+                {
+                    "tituloElements": "Voces cantando para Cristo",
+                    "imgElements": "portafolio\/logos\/voces-cantando-para-cristo.jpg",
+                    "dateElements": "February 2023",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "Menjívar",
+                    "imgElements": "portafolio\/logos\/pedro-menjivar.jpg",
+                    "dateElements": "May 2020",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "La Montaña",
+                    "imgElements": "portafolio\/logos\/la-montaña.jpg",
+                    "dateElements": "April 2020",
+                    "urlElements": "#"
+                },
+                {
+                    "tituloElements": "<div class='logo'><span class='p1'>desistemas<\/span><span class='p2'>WEB<\/span><span class='p3'>\/\/<\/span><\/div>",
+                    "imgElements": "portafolio\/logos\/desistemasweb2013.jpg",
+                    "dateElements": "September 2013",
+                    "urlElements": "#"
+                }
+            ]
+        },
+        {
+            "type": "app",
+            "backgroundImage": "portafolio\/bnr-mobiles.jpg",
+            "imgTabs": "fas fa-mobile",
+            "titulo": "Mobile apps",
+            "tituloPage": "Diseñamos lo que tu quieras",
+            "subTitulo": "La satisfacción de nuestros cliente y el agrado de servirles en su negocio o empresa a mejorar su productividad mediante publicidad en internet es lo que nos identifica y nos motiva a servirte mejor cada día.",
+            "item": []
+        },
+        {
+            "type": "design",
+            "backgroundImage": "portafolio\/bnr-designs.jpg",
+            "imgTabs": "fas fa-brush",
+            "titulo": "Graphic designs",
+            "tituloPage": "We design what you want",
+            "subTitulo": "The satisfaction of our clients and the pleasure of serving them in their business or company to improve their productivity through internet advertising is what identifies us and motivates us to serve you better every day.",
+            "item": []
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "nosotrosContent": {
+        "backgroundImage": "nosotros/bnr-nosotros.jpg",
+        "titulo": "About us",
+        "subTitulo": "We are a company dedicated to the Design and Development of Web Systems, using the latest technologies in current layout. Our team is a group of creative professionals who are passionate about design."
+    },
+    "nosotrosElements": [
+        {
+            "tituloElements": "desistemasWEB//",
+            "imgElements": "commons/logo.png",
+            "textElements": "We are a serious company, dedicated to the design and development of modern web systems. Our projects are made with the latest web technologies (Angular, React and Vue) and responsive design."
+        },
+        {
+            "tituloElements": "We are experts",
+            "imgElements": "nosotros/team.png",
+            "textElements": "We have highly qualified personnel with solid knowledge in web design, web programming and databases. Our projects are made with the latest web technologies and responsive design."
+        },
+        {
+            "tituloElements": "Mission",
+            "imgElements": "nosotros/mision.png",
+            "textElements": "Design and create web and multimedia elements of all kinds for our clients using the latest technologies in web design and development."
+        },
+        {
+            "tituloElements": "Vision",
+            "imgElements": "nosotros/vision.png",
+            "textElements": "Stay in the market, applying our creativity and passion in web design, to provide our quality product and approved by the client."
+        }
+    ]
+}
