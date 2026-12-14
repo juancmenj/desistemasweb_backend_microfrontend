@@ -1,0 +1,46 @@
+{
+    "staffContent": {
+        "backgroundImage": "staff\/bnr-staff.jpg",
+        "titulo": "Organización",
+        "subTitulo": "Contamos con personal altamente calificado y de sólidos conocimientos en HTML5, diseño, programación web y bases de datos. Nuestros proyectos son elaborados con las últimas tecnologías web y responsive design."
+    },
+    "elementos": [
+        {
+            "titulo": "Dirección",
+            "miembros": [
+                {
+                    "nombre": "Juan Menjívar",
+                    "cargo": "Fundador y director",
+                    "foto": "staff\/JuanMenjivar.jpg",
+                    "descripcion": "Cuenta con una larga experiencia en diseño y desarrollo web y un fuerte conocimiento en framework JavaScript como VueJs, ReactJs y Angular. ¡Ah!, tambien es desarrollador.",
+                    "redes": [
+                        {
+                            "url": "https:\/\/www.facebook.com\/desistemasweb",
+                            "icon": "fab fa-facebook-f"
+                        },
+                        {
+                            "url": "https:\/\/x.com\/desistemasweb",
+                            "icon": "fab fa-x-twitter"
+                        },
+                        {
+                            "url": "https:\/\/instagram.com\/desistemasweb_",
+                            "icon": "fab fa-instagram"
+                        },
+                        {
+                            "url": "https:\/\/instagram.com\/desistemasweb_",
+                            "icon": "fab fa-linkedin"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "titulo": "Gerencias",
+            "miembros": []
+        },
+        {
+            "titulo": "Especialistas",
+            "miembros": []
+        }
+    ]
+}

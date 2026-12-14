@@ -1,0 +1,24 @@
+{
+    "contenido": {
+        "backgroundImage": "oferta\/bnr-oferta.jpg",
+        "titulo": "Nuestros servicios para ti",
+        "subTitulo": "<strong>desistemasWEB//<\/strong> te ofrece servicios web de todo tipo, para clientes públicos y privados. Nuestros profesionales experimentados, nos permite brindarte el apoyo que necesitas. Nuestra pasión es el diseño web con el corazón y la satisfacción de nuestros clientes."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Páginas Web",
+            "imgElements": "oferta\/web_page.png",
+            "textElements": "Expertos en el diseño y elaboración de páginas web, clásicas y adaptables. Diseños flexibles y profesionales, sitios web adaptables a tus dispositivos moviles. Usamos tecnología frontend como Angular, React y Vue.<br><br><strong>Te ofrecemos:<\/strong> Diseños clásicos, diseños adaptables, sitios web dinámicos y estáticos, blogs, sitios Web de noticias y más..."
+        },
+        {
+            "tituloElements": "Marcas comerciales",
+            "imgElements": "oferta\/logos.png",
+            "textElements": "Somos expertos en la creación de logotipos para tu empresa. Contamos con alta experiencia en la creación de imagenes vectoriales y material publicitario.<br><br><strong>Te ofrecemos:<\/strong> Logotipos, marcas comerciales, imágenes vectoriales y más..."
+        },
+        {
+            "tituloElements": "Diseños Gráficos",
+            "imgElements": "oferta\/graphic_design.png",
+            "textElements": "Creamos la linea gráfica comercial para tu empresa. Publicidad impresa o digital. Creamos todo tipo de imagen digital para social media, marketing o internet.<br><br><strong>Te ofrecemos:<\/strong> Banners, flyers, brochures y más..."
+        }
+    ]
+}

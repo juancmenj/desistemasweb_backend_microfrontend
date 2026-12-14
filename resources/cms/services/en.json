@@ -1,0 +1,24 @@
+{
+    "contenido": {
+        "backgroundImage": "oferta\/\/bnr-oferta.jpg",
+        "titulo": "Our services for you",
+        "subTitulo": "<strong>desistemasWEB//<\/strong> offers you web services of all kinds, for public and private clients. Our experienced professionals allow us to provide you with the support you need. Our passion is web design with the heart and satisfaction of our clients."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Web pages",
+            "imgElements": "oferta\/web_page.png",
+            "textElements": "Experts in the design and development of web pages, classic and adaptable. Flexible and professional designs, websites adaptable to your mobile devices. We use Angular, React and Vue frontend technology.<br><br><strong>We offer you: <\/strong>Classic designs, adaptable designs, dynamic and static websites, blogs, news websites and more..."
+        },
+        {
+            "tituloElements": "Trademarks",
+            "imgElements": "oferta\/logos.png",
+            "textElements": "We are experts in creating logos for your company. We have extensive experience in creating vector images and advertising material.<br><br><strong> We offer you: <\/strong>Logos, trademarks, vector images and more..."
+        },
+        {
+            "tituloElements": "Graphic designs",
+            "imgElements": "oferta\/graphic_design.png",
+            "textElements": "We create the commercial graphic line for your company. Print or digital advertising. We create all kinds of digital images for social media, marketing or the internet.<br><br><strong> We offer you: <\/strong>Banners, flyers, brochures and more..."
+        }
+    ]
+}

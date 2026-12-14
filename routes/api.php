@@ -8,6 +8,8 @@ use App\Http\Controllers\WebPacksController;
 use App\Http\Controllers\PortfolioController;
 use App\Http\Controllers\ContactoController;
 use App\Http\Controllers\AboutUsController;
+use App\Http\Controllers\ServicesController;
+use App\Http\Controllers\StaffController;
 use Illuminate\Support\Facades\Route;
 
 //general
@@ -18,6 +20,8 @@ Route::get('/{lang}/webpacks', [WebPacksController::class, 'show']);
 Route::get('/{lang}/portfolio', [PortfolioController::class, 'show']);
 Route::get('/{lang}/contacto', [ContactoController::class, 'show']);
 Route::get('/{lang}/aboutUs', [AboutUsController::class, 'show']);
+Route::get('/{lang}/services', [ServicesController::class, 'show']);
+Route::get('/{lang}/staff', [StaffController::class, 'show']);
 //auth
 Route::post('/login', [AuthController::class, 'login']);
 

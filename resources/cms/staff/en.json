@@ -1,0 +1,46 @@
+{
+    "staffContent": {
+        "backgroundImage": "https:\/\/desistemasweb.com\/images\/img-banners\/bnr-staff.jpg",
+        "titulo": "company",
+        "subTitulo": "We have highly qualified personnel with solid knowledge in web design, web programming and databases. Our projects are made with the latest web technologies and responsive design."
+    },
+    "elementos": [
+        {
+            "titulo": "Direction",
+            "miembros": [
+                {
+                    "nombre": "Juan Menjívar",
+                    "cargo": "Founder and director",
+                    "foto": "https:\/\/desistemasweb.com\/images\/img-staff\/JuanMenjivar.jpg",
+                    "descripcion": "He is a Computer Systems Engineer, has a long experience in web design and development and a strong knowledge in React.",
+                    "redes": [
+                        {
+                            "url": "https:\/\/www.facebook.com\/desistemasweb",
+                            "icon": "fab fa-facebook-f"
+                        },
+                        {
+                            "url": "https:\/\/x.com\/desistemasweb",
+                            "icon": "fab fa-x-twitter"
+                        },
+                        {
+                            "url": "https:\/\/instagram.com\/desistemasweb_",
+                            "icon": "fab fa-instagram"
+                        },
+                        {
+                            "url": "https:\/\/instagram.com\/desistemasweb_",
+                            "icon": "fab fa-linkedin"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "titulo": "Gerencias",
+            "miembros": []
+        },
+        {
+            "titulo": "Especialistas",
+            "miembros": []
+        }
+    ]
+}
