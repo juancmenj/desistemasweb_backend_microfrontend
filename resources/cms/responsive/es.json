@@ -1,0 +1,29 @@
+{
+    "contenido": {
+        "backgroundImage": "responsive\/bnr-responsive.jpg",
+        "titulo": "Diseños Adaptables",
+        "subTitulo": "El diseño web responsive o adaptativo es una técnica de diseño web que busca la correcta visualización de una misma página en distintos dispositivos. Desde ordenadores de escritorio a tablets y móviles."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Resolución 1024px o más",
+            "imgElements": "responsive\/pc.png",
+            "textElements": "Esta resolición es ideal para computadoras con monitores o pantallas planas mayores a 1024px<\/p>"
+        },
+        {
+            "tituloElements": "Resolución 980px",
+            "imgElements": "responsive\/laptop.png",
+            "textElements": "<p>Para una mayor comodidad esta resolución se ajusta a las Laptops incluyento las tipo mini.<\/p>"
+        },
+        {
+            "tituloElements": "Resolución 768px",
+            "imgElements": "responsive\/tablet.png",
+            "textElements": "<p>Ideal para tablet, en esta resolución el diseño se ajusta verticalmente, para una mayor facilidad de la navegación.<\/p>"
+        },
+        {
+            "tituloElements": "Resolución 480px",
+            "imgElements": "responsive\/smartphone.png",
+            "textElements": "<p>Diseño adaptable en una sola columna para mejor facilidad de navegación, es perfecto para smarphones.<\/p>"
+        }
+    ]
+}

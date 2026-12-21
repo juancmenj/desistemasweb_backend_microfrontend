@@ -1,0 +1,19 @@
+{
+    "contenido": {
+        "backgroundImage": "designs\/bnr-webdesign.jpg",
+        "titulo": "Diseño y Desarrollo Web",
+        "subTitulo": "El término Diseño Web consiste en estructurar los elementos gráficos de un sitio web para expresar estéticamente la identidad visual de una compañía u organización. El Desarrollo Web es la actividad de construcción del sistema, incluye tareas de ensamble y programación."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Diseño Web",
+            "imgElements": "designs\/web_design.png",
+            "textElements": "Es la planificación, diseño e implementación de sitios web, tomando en cuenta la navegabilidad, interactividad, usabilidad y la interacción de medios como audio, texto, imagen, enlaces y vídeo.<\/p><p>El objetivo del diseño web es realzar la imagen de una compañía u organización a través de sus elementos gráficos con el objeto de reforzar su identidad visual, la confianza en el usuario y sobre todo cumplir las expectativas de este; y asi contar con la plena satisfacción de nuestros clientes."
+        },
+        {
+            "tituloElements": "Desarrollo Web",
+            "imgElements": "designs\/web_developer.png",
+            "textElements": "Son las tecnologías de software del lado del servidor y del cliente que combinan procesos de base de datos con el uso de un navegador en Internet a fin de realizar determinadas tareas o mostrar información.<\/p><p>El desarrollador web, que es quien realiza esta labor, preocupandose por el funcionamiento del software. Es tarea del diseñador web el aspecto final y del webmaster la integración. Las herramientas mas comunes en el desarrollo web son: FronEnd: Angular, React, Vue, Javascript, HTML y CSS; BackEnd: PHP, MySql, XML, entre otros."
+        }
+    ]
+}

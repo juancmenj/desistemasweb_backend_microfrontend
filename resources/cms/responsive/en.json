@@ -1,0 +1,29 @@
+{
+    "contenido": {
+        "backgroundImage": "responsive\/bnr-responsive.jpg",
+        "titulo": "Responsive Designs",
+        "subTitulo": "Responsive or adaptive web design is a web design technique that seeks the correct display of the same page on different devices. From desktops to tablets and mobiles."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Resolución 1024px o más",
+            "imgElements": "responsive\/pc.png",
+            "textElements": "This resolution is ideal for computers with monitors or flat screens larger than 1024px"
+        },
+        {
+            "tituloElements": "Resolución 980px",
+            "imgElements": "responsive\/laptop.png",
+            "textElements": "For a greater comfort this resolution adjusts to the Laptops including the mini type."
+        },
+        {
+            "tituloElements": "Resolución 768px",
+            "imgElements": "responsive\/tablet.png",
+            "textElements": "Ideal for tablets, in this resolution the design adjusts vertically, for greater ease of navigation."
+        },
+        {
+            "tituloElements": "Resolución 480px",
+            "imgElements": "responsive\/smartphone.png",
+            "textElements": "Adaptive single column design for ease of navigation, perfect for smartphones."
+        }
+    ]
+}

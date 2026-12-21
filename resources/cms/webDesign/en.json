@@ -1,0 +1,19 @@
+{
+    "contenido": {
+        "backgroundImage": "designs\/bnr-webdesign.jpg",
+        "titulo": "Web design and developer",
+        "subTitulo": "The term Web Design consists of structuring the graphic elements of a website to aesthetically express the visual identity of a company or organization. Web Development is the activity of building the system, it includes assembly and programming tasks."
+    },
+    "elementos": [
+        {
+            "tituloElements": "Web design",
+            "imgElements": "designs\/web_design.png",
+            "textElements": "It is the planning, design and implementation of websites, taking into account navigability, interactivity, usability and the interaction of media such as audio, text, image, links and video. <\/p> <p> The objective of web design is to enhance the image of a company or organization through its graphic elements in order to reinforce its visual identity, trust in the user and above all meet their expectations; and thus have the full satisfaction of our clients."
+        },
+        {
+            "tituloElements": "Web development",
+            "imgElements": "designs\/web_developer.png",
+            "textElements": "They are the software technologies on the server and client sides that combine database processes with the use of an Internet browser in order to perform certain tasks or display information. <\/p> <p> The web developer, which is who performs this work, worrying about the operation of the software. It is the job of the web designer for the final look and the webmaster for the integration. The most common tools in web development are: FronEnd: Angular, React, Vue, Javascript, HTML y CSS; BackEnd: PHP, MySql, XML, among others."
+        }
+    ]
+}

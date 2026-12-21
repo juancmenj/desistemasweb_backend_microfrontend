@@ -10,6 +10,8 @@ use App\Http\Controllers\ContactoController;
 use App\Http\Controllers\AboutUsController;
 use App\Http\Controllers\ServicesController;
 use App\Http\Controllers\StaffController;
+use App\Http\Controllers\WebDesignController;
+use App\Http\Controllers\ResponsiveController;
 use Illuminate\Support\Facades\Route;
 
 //general
@@ -22,6 +24,8 @@ Route::get('/{lang}/contacto', [ContactoController::class, 'show']);
 Route::get('/{lang}/aboutUs', [AboutUsController::class, 'show']);
 Route::get('/{lang}/services', [ServicesController::class, 'show']);
 Route::get('/{lang}/staff', [StaffController::class, 'show']);
+Route::get('/{lang}/webDesign', [WebDesignController::class, 'show']);
+Route::get('/{lang}/responsive', [ResponsiveController::class, 'show']);
 //auth
 Route::post('/login', [AuthController::class, 'login']);
 
